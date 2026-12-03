@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Timeline of lumidren's public repositories in 2026">
+<style>
+  text { font-family: 'JetBrains Mono','Cascadia Code','SF Mono',Consolas,'Liberation Mono',Menlo,monospace; }
+  .h { fill: #F2F5F7; font-size: 22px; font-weight: 800; letter-spacing: 1px; }
+  .s { fill: #6B7785; font-size: 15px; }
+  .pop { animation: up .55s ease-out both; }
+  @keyframes up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+.mo { fill: #6B7785; font-size: 13px; letter-spacing: 2px; }
+  .lab { fill: #A9B4BF; font-size: 13.5px; }</style>
+<rect width="1200" height="330" rx="14" fill="#0B0F14"/>
+<rect x=".5" y=".5" width="1199" height="329" rx="14" fill="none" stroke="#1F2933"/>
+<text x="34" y="52" class="h" >THE 2026 SHIP LOG</text>
+<text x="34" y="78" class="s" >24 public repos in four months. one dot each, on the day it went up.</text>
+<circle cx="950" cy="47" r="6" fill="#F5A524"/>
+<text x="964" y="52" class="" fill="#A9B4BF" font-size="14">november, aka no sleep</text>
+<line x1="50" y1="236" x2="1150" y2="236" stroke="#1F2933" stroke-width="2"/>
+<line x1="114.2" y1="230" x2="114.2" y2="242" stroke="#6B7785"/>
+<text x="120.2" y="256" class="mo" >AUG</text>
+<line x1="363.1" y1="230" x2="363.1" y2="242" stroke="#6B7785"/>
+<text x="369.1" y="256" class="mo" >SEP</text>
+<line x1="604.0" y1="230" x2="604.0" y2="242" stroke="#6B7785"/>
+<text x="610.0" y="256" class="mo" >OCT</text>
+<line x1="852.9" y1="230" x2="852.9" y2="242" stroke="#6B7785"/>
+<text x="858.9" y="256" class="mo" >NOV</text>
+<line x1="1093.8" y1="230" x2="1093.8" y2="242" stroke="#6B7785"/>
+<text x="1099.8" y="256" class="mo" >DEC</text>
+<circle class="pop" style="animation-delay:0.00s" cx="106.2" cy="222" r="7" fill="#38BDAE"/>
+<line x1="106.2" y1="262" x2="106.2" y2="270" stroke="#1F2933"/>
+<text x="106.2" y="284" class="lab" text-anchor="middle">CIPHER</text>
+<circle class="pop" style="animation-delay:0.05s" cx="178.5" cy="222" r="7" fill="#38BDAE"/>
+<circle class="pop" style="animation-delay:0.10s" cx="234.7" cy="222" r="7" fill="#38BDAE"/>
+<line x1="234.7" y1="262" x2="234.7" y2="294" stroke="#1F2933"/>
+<text x="234.7" y="308" class="lab" text-anchor="middle">CyberPulse</text>
+<circle class="pop" style="animation-delay:0.15s" cx="290.9" cy="222" r="7" fill="#38BDAE"/>
+<circle class="pop" style="animation-delay:0.20s" cx="290.9" cy="203" r="7" fill="#38BDAE"/>
+<circle class="pop" style="animation-delay:0.25s" cx="668.2" cy="222" r="7" fill="#38BDAE"/>
+<line x1="668.2" y1="262" x2="668.2" y2="270" stroke="#1F2933"/>
+<text x="668.2" y="284" class="lab" text-anchor="middle">GUARDIAN</text>
+<circle class="pop" style="animation-delay:0.30s" cx="796.7" cy="222" r="7" fill="#38BDAE"/>
+<line x1="796.7" y1="262" x2="796.7" y2="270" stroke="#1F2933"/>
+<text x="796.7" y="284" class="lab" text-anchor="middle">Pady</text>
+<circle class="pop" style="animation-delay:0.35s" cx="836.9" cy="222" r="7" fill="#38BDAE"/>
+<circle class="pop" style="animation-delay:0.40s" cx="869.0" cy="222" r="7" fill="#F5A524"/>
+<circle class="pop" style="animation-delay:0.45s" cx="869.0" cy="203" r="7" fill="#F5A524"/>
+<circle class="pop" style="animation-delay:0.50s" cx="869.0" cy="184" r="7" fill="#F5A524"/>
+<circle class="pop" style="animation-delay:0.55s" cx="869.0" cy="165" r="7" fill="#F5A524"/>
+<circle class="pop" style="animation-delay:0.60s" cx="869.0" cy="146" r="7" fill="#F5A524"/>
+<circle class="pop" style="animation-delay:0.65s" cx="869.0" cy="127" r="7" fill="#F5A524"/>
+<circle class="pop" style="animation-delay:0.70s" cx="869.0" cy="108" r="7" fill="#F5A524"/>
+<circle class="pop" style="animation-delay:0.75s" cx="877.0" cy="222" r="7" fill="#F5A524"/>
+<circle class="pop" style="animation-delay:0.80s" cx="941.2" cy="222" r="7" fill="#F5A524"/>
+<circle class="pop" style="animation-delay:0.85s" cx="981.4" cy="222" r="7" fill="#F5A524"/>
+<circle class="pop" style="animation-delay:0.90s" cx="981.4" cy="203" r="7" fill="#F5A524"/>
+<line x1="981.4" y1="262" x2="981.4" y2="294" stroke="#1F2933"/>
+<text x="981.4" y="308" class="lab" text-anchor="middle">TenantTrace + Sijill</text>
+<circle class="pop" style="animation-delay:0.95s" cx="989.4" cy="222" r="7" fill="#F5A524"/>
+<circle class="pop" style="animation-delay:1.00s" cx="1005.5" cy="222" r="7" fill="#F5A524"/>
+<circle class="pop" style="animation-delay:1.05s" cx="1021.5" cy="222" r="7" fill="#F5A524"/>
+<circle class="pop" style="animation-delay:1.10s" cx="1037.6" cy="222" r="7" fill="#F5A524"/>
+<circle class="pop" style="animation-delay:1.15s" cx="1093.8" cy="222" r="7" fill="#38BDAE"/>
+<line x1="1093.8" y1="262" x2="1093.8" y2="270" stroke="#1F2933"/>
+<text x="1093.8" y="284" class="lab" text-anchor="middle">Frostride</text>
+<text x="885.0" y="113" class="pop" fill="#F5A524" font-size="14" font-weight="700" style="animation-delay:1.3s">← Nov 3: 7 repos, one day</text>
+</svg>

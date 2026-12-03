@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="connection closed by lumidren">
+<style>
+  text { font-family: 'JetBrains Mono','Cascadia Code','SF Mono',Consolas,'Liberation Mono',Menlo,monospace; }
+  .h { fill: #F2F5F7; font-size: 22px; font-weight: 800; letter-spacing: 1px; }
+  .s { fill: #6B7785; font-size: 15px; }
+  .pop { animation: up .55s ease-out both; }
+  @keyframes up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+.blink { animation: blink 1.05s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }</style>
+<rect width="1200" height="120" rx="14" fill="#0B0F14"/>
+<rect x=".5" y=".5" width="1199" height="119" rx="14" fill="none" stroke="#1F2933"/>
+<text x="34" y="54" class="" fill="#38BDAE" font-size="20">$ exit</text><text x="34" y="88" class="" fill="#A9B4BF" font-size="18">connection closed by lumidren. you're welcome.</text><rect class="blink" x="548" y="73" width="11" height="20" fill="#38BDAE"/>
+</svg>

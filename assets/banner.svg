@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="lumidren: I build the security tools other people put on their wishlist">
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .prompt { fill: #38BDAE; font-size: 22px; }
+    .dim { fill: #6B7785; font-size: 18px; }
+    .name { fill: #F2F5F7; font-size: 86px; font-weight: 800; letter-spacing: -2px; }
+    .tag { fill: #C9D1D9; font-size: 20px; }
+    .hl { fill: #38BDAE; font-weight: 700; }
+    .side { fill: #8B98A5; font-size: 16px; }
+    .sideval { fill: #F2F5F7; font-size: 16px; font-weight: 700; }
+    .cursor { animation: blink 1.05s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .line1 { animation: up .6s ease-out both; }
+    .line2 { animation: up .6s .25s ease-out both; }
+    .line3 { animation: up .6s .5s ease-out both; }
+    .panel { animation: up .6s .75s ease-out both; }
+    @keyframes up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor, .line1, .line2, .line3, .panel { animation: none; }
+    }
+  </style>
+
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#38BDAE" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" rx="14" fill="#0B0F14"/>
+  <rect width="1200" height="300" rx="14" fill="url(#grid)"/>
+  <rect x=".5" y=".5" width="1199" height="299" rx="14" fill="none" stroke="#1F2933"/>
+
+  <!-- window chrome -->
+  <circle cx="34" cy="30" r="6" fill="#FF5F56"/>
+  <circle cx="54" cy="30" r="6" fill="#FFBD2E"/>
+  <circle cx="74" cy="30" r="6" fill="#27C93F"/>
+  <text x="1166" y="35" text-anchor="end" class="mono dim">~/lumidren — zsh</text>
+
+  <g class="line1">
+    <text x="56" y="96" class="mono prompt">$ whoami</text>
+  </g>
+  <g class="line2">
+    <text x="50" y="180" class="mono name">lumidren<tspan class="cursor" fill="#38BDAE">_</tspan></text>
+  </g>
+  <g class="line3">
+    <text x="56" y="232" class="mono tag">I build the security tools other people put on their <tspan class="hl">wishlist</tspan>.</text>
+    <text x="56" y="266" class="mono dim">blue team by trade · builder by compulsion · EJUST '27</text>
+  </g>
+
+  <!-- side panel -->
+  <g class="panel">
+    <rect x="884" y="74" width="282" height="196" rx="10" fill="#0F151C" stroke="#1F2933"/>
+    <text x="906" y="108" class="mono side">role</text>
+    <text x="1146" y="108" text-anchor="end" class="mono sideval">Blue Team</text>
+    <text x="906" y="144" class="mono side">langs</text>
+    <text x="1146" y="144" text-anchor="end" class="mono sideval">Py · Rust · Go · TS</text>
+    <text x="906" y="180" class="mono side">public repos</text>
+    <text x="1146" y="180" text-anchor="end" class="mono sideval">26</text>
+    <text x="906" y="216" class="mono side">humility</text>
+    <text x="1146" y="216" text-anchor="end" class="mono sideval" fill="#FF5F56" style="fill:#FF5F56">404</text>
+    <text x="906" y="252" class="mono side">status</text>
+    <text x="1146" y="252" text-anchor="end" class="mono sideval" style="fill:#27C93F">shipping</text>
+  </g>
+</svg>
